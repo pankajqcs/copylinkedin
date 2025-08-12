@@ -1,0 +1,189 @@
+
+.fc-button-group {
+  position: absolute;
+  z-index: 10;
+}
+
+.fc-toolbar-title {
+  display: none;
+}
+
+.fc-button-group {
+  z-index: 10;
+  align-items: center !important;
+}
+
+.fc-createPost-button {
+  background-color: blue !important;
+  color: white !important;
+}
+
+.fc-button {
+  background-color: white !important;
+  color: rgb(79, 72, 72) !important;
+}
+
+.fc .fc-button {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  background-color: white !important;
+  color: #333 !important;
+  /* Default text color */
+  padding: 8px 12px !important;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.fc-button:hover {
+  background-color: rgb(201, 197, 197) !important;
+
+}
+
+.fc-button:active,
+.fc-button:focus,
+.fc-button::after,
+.fc-button::before {
+  background-color: rgb(201, 197, 197) !important;
+}
+
+
+/* .fc-button-active,
+.fc-button-active:focus,
+.fc-button-active:active,
+.fc-button-active:hover,
+.fc-button-active::before,
+.fc-button-active::after {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent;
+} */
+
+.fc-button-active:focus-visible {
+  outline: none !important;
+}
+
+.fc-button-active::-moz-focus-inner {
+  border: 0 !important;
+}
+
+
+
+.fc-button-active {
+  /* height: 27px !important; */
+  width: 62px !important;
+  background-color: #F1F5F9 !important;
+  border: none !important;
+}
+
+.fc-button-active .fc-today-button {
+  /* position: relative; */
+  z-index: 1000000000000;
+}
+
+.fc-timegrid-slot {
+  height: 45px !important;
+  /* Increase height */
+
+}
+
+
+
+.fc-timeGridWeek-view {
+  border-radius: 15px !important;
+}
+
+.fc-day-today {
+  background: none !important;
+  border-radius: 9px;
+}
+
+.fc-day-today .fc-daygrid-day-frame {
+  background-color: black !important;
+  color: white;
+  border-radius: 9px;
+}
+
+
+.fc-header-toolbar {
+  justify-content: end !important;
+  gap: 5px;
+}
+
+.popUpEvent {
+  z-index: 10000;
+}
+
+.fc-daygrid-day-top {
+  /* width:auto !important; */
+  padding-inline: 6px;
+}
+
+.fc-view-harness {
+  background-color: rgba(255, 255, 255, 0.33);
+  /* White with 33% opacity */
+  border-radius: 25px !important;
+  border: 0px solid;
+
+}
+
+.fc.fc-media-screen {
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.fc-view-harness {
+  height: auto !important;
+  max-height: 100% !important;
+}
+
+.fc-createPost-button {
+  position: relative;
+  z-index: 100;
+}
+
+
+.fc-scrollgrid {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 0 !important;
+  margin: 3px 0 0 3px !important;
+  /* border: 0 solid white; */
+  border: none !important;
+  height: 100% !important;
+  /* background-color: rgba(255, 255, 255, 0.33) !important; */
+
+}
+
+.fc-scrollgrid-sync-inner {
+  margin: 10px !important;
+  /* border: 1px solid gray !important; */
+  box-shadow: gray 0 0 5px 0px;
+  border-radius: 12px !important;
+  background-color: #e6eaf2;
+  max-height: 105px !important;
+  min-height: 105px !important;
+  width: 119px !important;
+}
+
+.fc-theme-standard td,
+.fc-theme-standard th {
+  border: none !important;
+
+}
+
+.fc-dayGridMonth-view {
+  /* background-color: #ffffff; */
+  backdrop-filter: blur(31px);
+  border-radius: 17px;
+}
+
+.truncate-event-text {
+  white-space: nowrap !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}

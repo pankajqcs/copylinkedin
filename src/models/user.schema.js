@@ -1,0 +1,151 @@
+import mongoose from "mongoose";
+
+const passwordSchema = new mongoose.Schema(
+  {
+    password: {
+      type: String,
+      require: true,
+    },
+  },
+  { timestamps: true }
+);
+
+const userSchema = new mongoose.Schema(
+    {
+    firstName: {
+        type: String,
+        require: true,
+    },
+    lastName: {
+        type: String,
+        require: true,
+    },
+    email: {
+        type: String,
+        require: true,
+        unique: true,
+    },
+    passwordDetail: passwordSchema,
+    recoveryEmail: {
+        email:{
+            type: String,
+            default:""
+        },
+        verified:{
+            type:Boolean,
+            default:false,
+        }
+    },
+    sessionTimeOut: {
+        type: String,
+        default: "30min",
+    },
+    role: {
+        type: String,
+        default: null,
+    },
+    country: {
+        name: {
+            type: String,
+        },
+        code: {
+            type: String,
+        },
+    },
+    phone: {
+        type: String,
+        default: null,
+    },
+    avatar: {
+        type: String,
+        default: null,
+    },
+    clientDetail: {
+        id: {
+            type: String,
+            default: null,
+        },
+        name: {
+            type: String,
+            default: null,
+        },
+    },
+    planType: {
+        type: String,
+        default: "single",
+    },
+    clientDomain: {
+        type: String,
+        default: null,
+    },
+    planDuration: {
+        type: Date,
+        default: null,
+    },
+    freeTrial: {
+        type: Boolean,
+        default: true,
+    },
+    freeTrialDays: {
+        type: Number,
+        default: 7,
+    },
+    twoFactorAuth: {
+        type: Boolean,
+        default: false,
+    },
+    oldEmail: [
+        {
+            type: String,
+        },
+    ],
+    paymentDetail: {
+        subscriptionId: {
+            type: String,
+            default: null,
+        },
+        customerId: {
+            type: String,
+            default: null,
+        },
+        paymentData: [
+            {
+            status: {
+                type: String,
+            },
+            invoiceURL: {
+                type: String,
+            },
+            },
+        ],
+    },
+    platforms: [
+        {
+            platformName: {
+            type: String,
+            default: null,
+            },
+            accessToken: {
+            type: String,
+            default: null,
+            },
+            name: {
+            type: String,
+            default: null,
+            },
+            uniqueId: {
+            type: String,
+            default: null,
+            },
+        },
+    ],
+    },
+    { timestamps: true },
+    { strict: false }
+);
+
+// For Temp using planType as String after Plan Schema Ready Replace it with this .
+// planType: { type: mongoose.Schema.Types.ObjectId, ref: 'Plan' }
+
+const User = mongoose.models.User || mongoose.model("User", userSchema);
+export default User;
